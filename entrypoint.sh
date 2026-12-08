@@ -1,4 +1,4 @@
-#!/bin/sh
+#!/bin/bash
 set -eu
 
 : "${DATABASE_URI:?DATABASE_URI is not set}"
